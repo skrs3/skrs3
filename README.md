@@ -15,7 +15,7 @@
 
 **Building software. Solving problems. Exploring ideas.**
 
-Independent developer focused on creating useful software, lightweight applications, development tools and automation systems.
+Independent developer focused on creating useful software, lightweight applications, development tools and automation systems. 
 
 I enjoy taking an idea from concept to a working product, experimenting with technologies and finding simpler ways to solve complex problems.
 
