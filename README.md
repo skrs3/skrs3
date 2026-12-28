@@ -1,16 +1,29 @@
-## Hi there 👋
+```text
+┌────────────────────────────────────────────────────────────────┐
+│                                                                │
+│   ███████╗██╗  ██╗██████╗ ███████╗██████╗                      │
+│   ██╔════╝██║ ██╔╝██╔══██╗██╔════╝╚════██╗                     │
+│   ███████╗█████╔╝ ██████╔╝███████╗ █████╔╝                     │
+│   ╚════██║██╔═██╗ ██╔══██╗╚════██║ ╚═══██╗                     │
+│   ███████║██║  ██╗██║  ██║███████║██████╔╝                     │
+│   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═════╝                      │
+│                                                                │
+│   [ vibe coder ] · [ tool builder ] · [ zero bloat ]           │
+│                                                                │
+└────────────────────────────────────────────────────────────────┘
 
-<!--
-**skrs3/skrs3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+// i build small, sharp utilities to fix annoying workflows.
 
-Here are some ideas to get you started:
+// no frameworks unless necessary. if it feels slow, i rewrite it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+╭─[ what i mess with ]───────────────────────────────────────────╮
+│                                                                │
+│  ▸ desktop tools   :: c# (.net), python, electron              │
+│  ▸ automation      :: batch scripts, file parsers, pipelines   │
+│  ▸ experiments     :: anything fast, minimal, or fun to break  │
+│                                                                │
+╰────────────────────────────────────────────────────────────────╯
+
+[ c# ]──[ python ]──[ js ]──[ node ]──[ html/css ]
+
+:: status: building · mode: minimal · built for function ::
