@@ -48,8 +48,8 @@ engineering:
 
 | Project | Description |
 |:--|:--|
-| **Cashwave** | A desktop finance application with a modern interface and practical features. |
-| **LastMile World Builder** | A custom development toolkit for procedural world and environment creation in Unity. |
+| **Cashwave** | A desktop finance application featuring a cinematic dark interface and practical financial tools. |
+| **ARC** | A free, lightweight and fast file archiver — a WinRAR alternative focused on simplicity and performance. |
 
 ### `03 / technologies`
 
